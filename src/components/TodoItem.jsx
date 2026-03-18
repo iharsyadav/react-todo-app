@@ -7,7 +7,7 @@ export default function TodoItem({ task, deleteTask }) {
         onClick={() => deleteTask(task.id)}
         className="text-red-400 hover:text-red-600"
       >
-        Delete
+        Delete y
       </button>
     </li>
   );
